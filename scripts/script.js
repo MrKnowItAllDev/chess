@@ -112,7 +112,6 @@ function attachToNode(tiles) {
         document.querySelector(`#${x}${pawnB.pos.x}-${pawnB.pos.y}`).src = pawnB.piece;
         pos++;
     }
-
 }
 
 function createBoard() {
