@@ -1,0 +1,53 @@
+:root {
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.screen {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+}
+
+.title-section {
+    text-align: center;
+}
+
+.player-scores {
+    display: flex;
+    justify-content: space-between;
+    width: 600px;
+    height: 60px;
+}
+
+.board-section  {
+    background-color: #e3e3e3;
+    width: 803px;
+    height: 803px;
+    border: 2px solid #000;
+}
+
+#chess-board {
+    display: flex;
+    flex-wrap: wrap;
+    width: 800px;
+    height: 800px;
+}
+
+.img {
+    display: none;
+}
+
+.tile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
